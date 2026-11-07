@@ -65,7 +65,6 @@ mnesia/
 rabbitmq/
 rabbitmq-data/
 activemq-data/
-# SageMath parsed files
 *.sage.py
 .env
 .envrc
